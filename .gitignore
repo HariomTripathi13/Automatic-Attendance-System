@@ -1,0 +1,19 @@
+# 1. Python Compile Files (Junk)
+__pycache__/
+*.pyc
+
+# 2. Virtual Environments (Where your libraries live - NEVER upload this)
+venv/
+env/
+.env
+
+# 3. VS Code Settings (Your local editor settings - implied by your Pylance error)
+.vscode/
+
+# 4. Project Specific Files
+# Ignore the generated CSV so you don't upload testing data
+attendance.csv
+
+# 5. PRIVACY WARNING:
+# Uncomment the line below if your 'photos' folder has real personal images
+# photos/
